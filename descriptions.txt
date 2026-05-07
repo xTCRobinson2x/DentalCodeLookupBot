@@ -1,0 +1,550 @@
+Periodic Oral Evaluation
+Limited Oral Evaluation-Problem Focused
+Comprehensive Oral Evaluation
+Detailed and Extensive oral Evaluation-Problem Focused, By Report
+Re-evaluation - Limited, Problem Focused
+Comprehensive Periodontal Examination (New or Established Client)
+Intraoral - Full Mouth X-rays (Including Bitewings)
+Intraoral - 1 Periapical X-ray, First Film
+Intraoral - Additional Periapical X-ray
+Intraoral - Occlusal X-ray
+Extraoral - First Film
+Extraoral - Each Additional Film
+1 Bitewing X-ray
+2 Bitewing X-rays
+4 Bitewing X-rays
+Vertical Bitewings - 7 To 8 Films
+A-P or Lateral Skull & Facial X-ray
+Sialography
+TMJ Joint Arthrogram, including injection
+Other TMJ Films, By Report
+Panoramic X-ray
+Cephalometric Film
+Oral/Facial Images (Included Intra and Extraoral Images)
+Microscopic Examination
+Caries susceptibility tests
+Pulp Vitality Test
+Diagnostic Casts
+Accession of Tissue, Gross Examination, Preparation and Transmission of Written Report
+Accession of Tissue, Gross and Microscopic Examination, Preparation and Transmission of Written Report
+Accession of Tissue, Gross Examination, Including Assessment of Surgica l Margins for Presence of Disease, Preparation and Transmission of Written Repor t
+Processing and Interpretation of Cytologic Smears, Including Preparatio n and Transmission of Written Report
+Other Oral Pathology Procedures, By Report
+Unspecified Diagnostic Procedure, By Report
+Cleaning-Adult (Transitional or Permanent Teeth)
+Cleaning-Child (Primary or Transitional Teeth)
+Topical Fluoride Including Prophy-Child
+Fluoride Topical Excluding Prophy-Child
+Fluoride Topical Excluding Prophy-Adult
+Topical Fluoride Including Prophy-Adult
+Nutritional Counseling for Control of Dental Disease
+Tobacco Counseling
+Oral Hygiene Instruction
+Sealant (per tooth)
+Space Maintainer-Fixed-Unilateral
+Space Maintainer-Fixed-Bilateral
+Space Maintainer-Removable-Unilateral
+Space Maintainer-Removable-Bilateral
+Recementation of Space Maintainer
+Amalgam-One Surface, Primary or Permanent
+Amalgam-Two Surfaces, Primary or Permanent
+Amalgam-Three Surfaces, Primary or Permanent
+Amalgam-Four or More Surfaces, Primary or Permanent
+Composite 1 Surface-Anterior
+Composite 2 Surfaces-Anterior
+Composite 3 Surfaces-Anterior
+Composite 4 Or More Surfaces-Anterior
+Composite Resin Crown-Anterior
+Composite 1 Surface-Posterior
+Composite 2 Surfaces-Posterior
+Composite 3 Surfaces-Posterior
+Composite 4 Or More Surfaces-Posterior
+Gold Foil 1 Surface
+Gold Foil 2 Surfaces
+Gold Foil 3 Surfaces
+Inlay-Metallic-1 Surface
+Inlay-Metallic-2 Surfaces
+Inlay-Metallic-3 Surfaces
+Onlay-Metallic-2 Surfaces
+Onlay-Metallic-3 Surfaces
+Onlay-Metallic-4 or More Surfaces
+Inlay-Porcelain/Ceramic-1 Surface
+Inlay-Porcelain/Ceramic-2 Surfaces
+Inlay-Porcelain/Ceramic-3 Surfaces
+Onlay-Porcelain/Ceramic-2 Surfaces
+Onlay-Porcelain/Ceramic-3 Surfaces
+Onlay-Porcelain/Ceramic-4 or More Surfaces
+Inlay-Composite/Resin-1 Surface
+Inlay-Composite/Resin-2 Surfaces
+Inlay-Composite/Resin-3 Surfaces
+Onlay-Composite/Resin-2 Surfaces
+Onlay-Composite/Resin-3 Surfaces
+Onlay-Composite/Resin-4 or More Surfaces
+Crown-Resin-Indirect (Fiber, Porcelain, or Ceramic Reinforced Polymer)
+Crown-Resin with High Noble Metal
+Crown-Resin with Predominantly Base Metal
+Crown-Resin with Noble Metal
+Crown-All Porcelain/Ceramic
+Crown-Porcelain Fused to High Noble Metal
+Crown-Porcelain Fused to Predominantly Base Metal
+Crown-Porcelain Fused to Noble Metal
+Crown-3/4 Cast High Noble Metal
+Crown-3/4 Cast Predominantly Base Metal
+Crown-3/4 Cast Noble Metal
+Crown-3/4 Porcelain/Ceramic
+Crown-Full Cast High Noble Metal
+Crown-Full Cast Predominantly Base Metal
+Crown-Full Cast Noble Metal
+Provisional Crown (Interim Restoration Of At Least 6 Months)
+Recement Inlay
+Recement Crown
+Prefabricated Stainless Steel Crown-Primary Tooth
+Prefabricated Stainless Steel Crown-Permanent Tooth
+Prefabricated Resin Crown
+Prefabricated Stainless Steel Crown with Resin Window
+Sedative Filling
+Crore Build Up, Including Any Pins
+Pin Retention-Per Tooth, In Addition to Restoration
+Cast Post and Core in Addition to Crown
+Each Additional Cast Post - Same Tooth (Restorative)
+Prefabricated Post and Core in Addition to Crown
+Post Removal (not in conjunction with endodontic therapy)
+Each Additional Prefab Post - Same Tooth (Restorative)
+Labial Veneer (resin laminate)-Chairside
+Labial Veneer (resin laminate)-Laboratory
+Labial Veneer (porcelain laminate)-Laboratory
+Temporary Crown (fractured tooth)
+Crown Repair, by Report
+Unspecified Restorative Procedure, by Report
+Pulp Cap - Direct (excluding final restoration)
+Pulp Cap - Indirect (excluding final restoration)
+Therapeutic Pulpotomy (excluding final restoration)
+Pulpal Debridement-Primary and Permanent Teeth
+Root Canal, (resorbable filling) - Anterior, Primary Tooth (excluding f inal restoration)
+Root Canal, (resorbable filling) - Posterior, Primary Tooth (excluding final restoration)
+Root Canal, Anterior
+Root Canal, Bicuspid
+Root Canal, Molar
+Treatment of Root Canal Obstruction; Non-Surgical Access
+Incomplete Endodontic Therapy; Inoperable or Fractured Tooth
+Internal Root Repair of Perforation Defects (Not Iatrogenic by Provider Filing Claim)
+Retreatment-Anterior
+Retreatment-Bicuspid
+Retreatment-Molar
+Apexification/Recalcification-Initial Visit
+Apexification/Recalcification-Interim Visit
+Apexification/Recalcification-Final Visit
+Apicoectomy/Periradicular Surgery-Anterior
+Apicoectomy/Periradicular Surgery-Bicuspid (first root)
+Apicoectomy/Periradicular Surgery-Molar (first root)
+Apicoectomy/Periradicular Surgery (each additional root)
+Retrograde Filling-Per Root
+Root Amputation-Per Root
+Endodontic Endosseous Implant
+Intentional Replantation (Including Necessary Splinting)
+Surgical Procedure for Isolation of Tooth with Rubber Dam
+Hemisection (including any root removal, not root canal)
+Canal Preparation For Post
+Unspecified Endodontic Procedure, by Report
+Gingivectomy/plasty-Four or More Contiguous Teeth or Bounded Teeth Spac es
+Gingivectomy/plasty-One to Three Teeth, per Quadrant
+Gingival Flap Procedure, Including Root Planing-Four or More Contiguous Teeth or Bounded Teeth Spaces
+Gingival Flap Procedure, Including Root Planing-One to Three Teeth, per Quadrant
+Apically Positioned Flap
+Crown Lengthening-Hard Tissue
+Mucogingival Surgery-per Quadrant
+Osseous Surgery-Four or More Contiguous Teeth or Bounded Teeth Spaces
+Osseous Surgery-One to Three Teeth, per Quadrant
+Bone Replacement Graft-First Site in Quadrant
+Bone Replacement Graft-Each Additional Site in Quadrant
+Biologic Materials to Aid in Soft and Osseous Tissue Regeneration
+Guided Tissue Regeneration-Resorbable Barrier, Per Site
+Guided Tissue Regeneration-Non-resorbable Barrier, Per Site, Per Tooth
+Surgical Revision Procedure, Per Tooth
+Pedicle Soft Tissue Graft Procedure
+Free Soft Tissue Graft Procedure
+Subepithelial Connective Tissue Graft
+Distal or Proximal Wedge Procedure
+Soft Tissue Allograft
+Combined Connective Tissue and Double Pedicle Graft
+Provisional Splint-Intracoronal
+Provisional Splint-Extracoronal
+Periodontal Scaling and Root Planing-Four or More Contiguous Teeth or B ounded Teeth Spaces
+Periodontal Scaling and Root Planing-One to Three Teeth, per Quadrant
+Full Mouth Debridement to Enable Comprehensive Periodontal Evaluation a nd Diagnosis
+Localized Delivery of Chemotherapeutic Agents Via A Controlled Release Vehicle
+Periodontal Maintenance, Following Active Therapy (Surgical or Non-Surg ical)
+Unscheduled Dressing Change (Other Than Treating Dentist)
+Unspecified Periodontal Procedure, by Report
+Complete Upper Denture
+Complete Lower Denture
+Immediate-Complete Upper Denture
+Immediate-Complete Lower Denture
+Upper Partial Denture - Resin
+Lower Partial Denture - Resin
+Upper Partial Denture - Cast Metal With Resin Denture Base
+Lower Partial Denture - Cast Metal With Resin Denture Base
+Removable Unilateral Partial Denture - One Piece Cast Metal
+Adjust Complete Upper Denture
+Adjust Complete Lower Denture
+Adjust Partial Denture Upper
+Adjust Partial Denture Lower
+Repair Broken Complete Denture Base
+Replace Missing or Broken Teeth-Complete Denture (each tooth)
+Partial Denture Repair, Resin Base
+Partial Denture Repair, Cast Framework
+Partial Denture Repair or Replace Broken Clasp
+Partial Denture Replace Broken Teeth, Per Tooth
+Add Tooth To Existing Partial Denture
+Add Clasp To Existing Partial Denture
+Replace All Teeth and Acrylic on Cast Metal Framework (Maxillary)
+Replace All Teeth and Acrylic on Cast Metal Framework (Mandibular)
+Rebase Complete Upper Denture
+Rebase Complete Lower Denture
+Rebase Upper Partial Denture
+Rebase Lower Partial Denture
+Reline Complete Upper Denture (chairside)
+Reline Complete Lower Denture (chairside)
+Reline Upper Partial Denture (chairside)
+Reline Lower Partial Denture (chairside)
+Reline Complete Upper Denture (lab)
+Reline Complete Lower Denture (lab)
+Reline Upper Partial Denture (lab)
+Reline Lower Partial Denture (lab)
+Interim Complete Denture Upper
+Interim Complete Denture Lower
+Interim Partial Denture Upper
+Interim Partial Denture Lower
+Tissue Conditioning, Upper
+Tissue Conditioning, Lower
+Overdenture-Complete, by Report
+Overdenture-Partial, by Report
+Precision Attachment, by Report
+Replacement of Replaceable Part of Semi-Precision Attachment (Male or F emale Component)
+Modification of Removable Prosthesis Following Implant Surgery
+Unspecified Removable Prosthodontic Procedure, by Report
+Facial Moulage (sectional)
+Facial Moulage (complete)
+Nasal Prosthesis
+Auricular Prosthesis
+Orbital Prosthesis
+Ocular Prosthesis
+Facial Prosthesis
+Nasal Septal Prosthesis
+Ocular Prosthesis, Interim
+Cranial Prosthesis
+Facial Augmentation Implant Prosthesis
+Nasal Prosthesis, Replacement
+Auricular Prosthesis, Replacement
+Orbital Prosthesis, Replacement
+Facial Prosthesis, Replacement
+Obturator Prosthesis, Surgical
+Obturator Prosthesis, Definitive
+Obturator Prosthesis, Modification
+Mandibular Resection Prosthesis with Guide Flange
+Mandibular Resection Prosthesis without Guide Flange
+Obturator Prosthesis, Interim
+Trismus Appliance (not for TMD treatment)
+Feeding Aid
+Speech Aid Prosthesis, Pediatric
+Speech Aid Prosthesis, Adult
+Palatal Augmentation Prosthesis
+Palatal Lift Prosthesis, Definitive
+Palatal Lift Prosthesis, Interim
+Palatal Lift Prosthesis, Modification
+Speech Aid Prosthesis, Modification
+Surgical Stent
+Radiation Carrier
+Radiation Shield
+Radiation Cone Locator
+Fluoride Gel Carrier
+Commissure Splint
+Surgical Splint
+Unspecified Maxillofacial Prosthesis, by Report
+Surgical Placement of Implant Body:  Endosteal Implant
+Abutment Placement or Substitution:  Endosteal Implant
+Surgical Placement Eposteal Implant
+Surgical Placement Transosteal Implant
+Implant/Abutment Supported Removable Denture for Completely Edentulous Arch
+Implant/Abutment Supported Removable Denture for Partially Edentulous A rch
+Dental Implant Supported Connecting Bar
+Prefabricated Abutment
+Custom Abutment (e.g. UCLA abutment)
+Abutment Supported Porcelain/Ceramic Crown
+Abutment Supported Porcelain Fused to Metal Crown, High Noble Metal
+Abutment Supported Porcelain Fused to Metal Crown, Predominantly Base M etal
+Abutment Supported Porcelain Fused to Metal Crown, Noble Metal
+Abutment Supported Cast Metal Crown, High Noble Metal
+Abutment Supported Cast Metal Crown, Predominantly Base Metal
+Abutment Supported Cast Metal Crown, Noble Metal
+Implant Supported Porcelain/Ceramic Crown
+Implant Supported Porcelain Fused to Metal Crown (Titanium, Titanium Al loy, High Noble Metal)
+Implant Supported Metal Crown (Titanium, Titanium Alloy, High Noble Met al)
+Abutment Supported Retainer for Porcelain/Ceramic Fixed Partial Denture
+Abutment Supported Retainer for Porcelain Fused to Metal Fixed Partial Denture, High Noble Metal
+Abutment Supported Retainer for Porcelain Fused to Metal Fixed Partial Denture, Predominantly Base Metal
+Abutment Supported Retainer for Porcelain Fused to Metal Fixed Partial Denture, Noble Metal
+Abutment Supported Retainer for Cast Metal Fixed Partial Denture, High Noble Metal
+Abutment Supported Retainer for Cast Metal Fixed Partial Denture, Predo minantly Base Metal
+Abutment Supported Retainer for Cast Metal Fixed Partial Denture, Noble Metal
+Implant Supported Retainer for Ceramic Fixed Partial Denture
+Implant Supported Retainer for Porcelain Fused to Metal Fixed Partial D enture (Titanium, Titanium Alloy, or High Noble Metal)
+Implant Supported Retainer for Cast Metal Fixed Partial Denture (Titani um, Titanium Alloy, or High Noble Metal)
+Implant/Abutment Supported Fixed Denture for Completely Edentulous Arch
+Implant/Abutment Supported Fixed Denture for Partially Edentulous Arch
+Implant Maintenance Procedures
+Repair Implant Supported Prosthesis, by Report
+Repair Implant Abutment, By Report
+Implant Removal, by Report
+Unspecified Implant Procedure, by Report
+Pontic-Cast High Noble Metal
+Pontic-Cast Predominantly Base Metal
+Pontic-Cast Noble Metal
+Pontic-Porcelain Fused to High Noble Metal
+Pontic-Porcelain Fused to Predominantly Base Metal
+Pontic-Porcelain Fused to Noble Metal
+Pontic-Porcelain/Ceramic
+Pontic-Resin with High Noble Metal
+Pontic-Resin with Predominantly Base Metal
+Pontic-Resin with Noble Metal
+Pontic-Provisional (6 months or more)
+Bridge retainer-Cast Metal for Resin Bonded Bridge
+Bridge retainer-Porcelain/Ceramic for Resin Bonded Bridge
+Bridge retainer-Inlay-Porcelain/Ceramic-2 Surfaces
+Bridge retainer-Inlay-Porcelain/Ceramic-3 or More Surfaces
+Bridge retainer-Inlay-Cast High Noble Metal-2 Surfaces
+Bridge retainer-Inlay-Cast High Noble Metal-3 or More Surfaces
+Bridge retainer-Inlay-Cast Predominantly Base Metal-2 Surfaces
+Bridge retainer-Inlay-Cast Predominantly Base Metal-3 or More Surfaces
+Bridge retainer-Inlay-Cast Noble Metal-2 Surfaces
+Bridge retainer-Inlay-Cast Noble Metal-3 or More Surfaces
+Bridge retainer-Onlay-Porcelain/Ceramic-2 Surfaces
+Bridge retainer-Onlay-Porcelain/Ceramic-3 or More Surfaces
+Bridge retainer-Onlay-Cast High Noble Metal-2 Surfaces
+Bridge retainer-Onlay-Cast High Noble Metal-3 or More Surfaces
+Bridge retainer-Onlay-Cast Predominantly Base Metal-2 Surfaces
+Bridge retainer-Onlay-Cast Predominantly Base Metal-3 or More Surfaces
+Bridge retainer-Onlay-Cast Noble Metal-2 Surfaces
+Bridge retainer-Onlay-Cast Noble Metal-3 or More Surfaces
+Bridge retainer-Resin with High Noble Metal
+Bridge retainer-Resin with Predominantly Base Metal
+Bridge retainer-Resin with Noble Metal
+Bridge retainer-Porcelain/Ceramic
+Bridge retainer-Porcelain Fused to High Noble Metal
+Bridge retainer-Porcelain Fused to Predominantly Base Metal
+Bridge retainer-Porcelain Fused to Noble Metal
+Bridge retainer-3/4 Cast High Noble Metal
+Bridge retainer-3/4 Cast Predominantly Base Metal
+Bridge retainer-3/4 Cast Noble Metal
+Bridge retainer-3/4 Porcelain/Ceramic
+Bridge retainer-Full Cast High Noble Metal
+Bridge retainer-Full Cast Predominantly Base Metal
+Bridge retainer-Full Cast Noble Metal
+Bridge retainer-Provisional (6 Months or More)
+Connector Bar
+Recement Bridge
+Stress Breaker
+Precision Attachment
+Cast Post and Core in Addition to Bridge retainer
+Cast Post as Part of Bridge retainer
+Prefabricated Post and Core in Addition to Bridge retainer
+Core Build-up for Bridge retainer, Including Any Pins
+Coping-Metal
+Each Additional Cast Post - Same Tooth (Implant)
+Each Additional Prefab Post - Same Tooth (Implant)
+Bridge Repair, by Report
+Pediatric Bridge (Primarily for Esthetic Reasons)
+Unspecified Fixed Prosthodontic Procedure, by Report
+Extraction, Primary Tooth-Coronal Remnants
+Extraction, Erupted Tooth or Exposed Root
+Extraction, Surgical
+Extraction Impacted Tooth-Soft Tissue
+Extraction Impacted Tooth-Partial Bony
+Extraction Impacted Tooth-Complete Bony
+Extraction Impacted Tooth-Complete Bony, Complications
+Surgical Removal of Residual Roots
+Oral Antral Fistula Closure
+Primary Closure of a Sinus Perforation
+Tooth Reimplantation and/or Stabilization of Accidentally Evulsed or Di splaced Tooth
+Tooth Transplantation
+Surgical Access of Unerupted Tooth (may include, but not limited to pla cement of attachment for eruption)
+Surgical Exposure of Tooth to Aid Eruption
+Mobilization of Erupted or Malpositioned Tooth to Aid Eruption
+Biopsy of Oral Tissue-Hard (bone, tooth)
+Biopsy of Oral Tissue-Soft (all others)
+Cytology Sample Collection
+Surgical Repositioning of Teeth
+Transseptal Fiberotomy, By Report
+Alveoloplasty in Conjunction with Extractions-per Quadrant
+Alveoloplasty not in Conjunction with Extractions-per Quadrant
+Vestibuloplasty-Ridge Extension (Secondary Epithelialization)
+Vestibuloplasty-Ridge Extension (Grafts, Muscles, Etc.)
+Excision of Benign Lesion Diameter Up To 1.25 cm
+Excision of Benign Lesion Diameter Greater Than 1.25 cm
+Excision of Benign Lesion, Complicated
+Excision of Malignant Lesion Diameter Up To 1.25 cm
+Excision of Malignant Lesion Diameter Greater Than 1.25 cm
+Excision of Malignant Lesion, Complicated
+Destruction of Lesion(s) by Physical or Chemical Methods, by Report
+Excision of Malignant Tumor-Lesion Diameter up to 1.25 cm
+Excision of Malignant Tumor-Lesion Diameter Greater than 1.25 cm
+Removal of Benign Odontogenic Cyst/Tumor-Lesion Diameter up to 1.25 cm
+Removal of Benign Odontogenic Cyst/Tumor-Lesion Diameter Greater than 1 .25 cm
+Removal of Benign Nonodontogenic Cyst/Tumor-Lesion Diameter up to 1.25 cm
+Removal of Benign Nonodontogenic Cyst/Tumor-Lesion Diameter Greater tha n 1.25 cm
+Removal of Lateral Exostosis-Maxilla or Mandible
+Removal of Torus Palatinus
+Removal of Torus Mandibularis
+Surgical Reduction of Osseous Tuberosity
+Radical Resection of Mandible with Bone Graft
+Incision And Drainage Of Abscess-Intraoral Soft Tissue
+Incision And Drainage Of Abscess-Extraoral Soft Tissue
+Removal of Foreign Body, Skin, or Subcutaneous Alveolar Tissue
+Removal of Reaction-Producing Foreign Bodies-Musculoskeletal System
+Partial Ostectomy/Sequestrectomy for Removal of Non-Vital Bone
+Maxillary Sinusotomy for Removal of Tooth Fragment or Foreign Body
+Maxilla-Open Reduction (teeth immobilized if present)
+Maxilla-Closed Reduction (teeth immobilized if present)
+Mandible-Open Reduction (teeth immobilized if present)
+Mandible-Closed Reduction (teeth immobilized if present)
+Malar/Zygomatic Arch-Open Reduction (Fracture)
+Malar/Zygomatic Arch-Closed Reduction (Fracture)
+Alveolus-Closed Reduction, May Include Stabilization of Teeth
+Alveolus-Open Reduction, May Include Stabilization of Teeth
+Facial Bones-Complicated Reduction (Fracture)
+Maxilla-Open Reduction
+Maxilla-Closed Reduction
+Mandible-Open Reduction
+Mandible-Closed Reduction
+Malar/Zygomatic Arch-Open Reduction (Reconstruction)
+Malar/Zygomatic Arch-Closed Reduction (Reconstruction)
+Alveolus-Open Reduction Stabilization of Teeth
+Alveolus-Closed Reduction Stabilization of Teeth
+Facial Bones-Complicated Reduction (Reconstruction)
+Open Reduction of Dislocation
+Closed Reduction of Dislocation
+Manipulation Under Anesthesia
+Condylectomy
+Surgical Discectomy; With/Without Implant
+Disc Repair
+Synovectomy
+Myotomy
+Joint Reconstruction
+Arthrotomy
+Arthroplasty
+Arthrocentesis
+Non-Arthroscopic Lysis and Lavage
+Arthroscopy-Diagnosis, With or Without Biopsy
+Arthroscopy-Surgical: Lavage and Lysis of Adhesions
+Arthroscopy-Surgical: Disc Repositioning and Stabilization
+Arthroscopy-Surgical: Synovectomy
+Arthroscopy-Surgical: Discectomy
+Arthroscopy-Surgical: Debridement
+Occlusal Orthotic Device, by Report
+Unspecified TMD Therapy, by Report
+Suture of Recent Small Wounds Up To 5 cm
+Complicated Suture-Up To 5 cm
+Complicated Suture-Greater Than 5 cm
+Skin Graft (identify defect covered, location, and type of graft)
+Osteoplasty-for Orthognathic Deformities
+Osteotomy-Mandibular Rami
+Osteotomy-Mandibular Rami, With Bone Graft
+Osteotomy-Segmented or Subapical-per Sextant or Quadrant
+Osteotomy-Body of Mandible
+LeFort I (maxilla-total)
+LeFort I (maxilla-segmented)
+LeFort II or LeFort III-Without Bone Graft
+LeFort II or LeFort III-With Bone Graft
+Graft of the Mandible-Autogenous or Nonautogenous
+Repair of Maxillofacial Soft and Hard Tissue Defect
+Frenulectomy (frenectomy or frenotomy)-Separate Procedure
+Excision of Hyperplastic Tissue-per Arch
+Excision of Pericoronal Gingiva
+Surgical Reduction of Fibrous Tuberosity
+Sialolithotomy
+Excision of Salivary Gland, by Report
+Sialodochoplasty
+Closure of Salivary Fistula
+Emergency Tracheotomy
+Coronoidectomy
+Implant-Facial Bones
+Implant-Other Than Facial Bones
+Synthetic Graft - Mandible or Facial Bones, by Report
+Implant - Mandible for Augmentation Purposes (Excluding Alveolar Ridge) , by Report
+Appliance Removal (Not By Dentist Who Placed Appliance)
+Unspecified Oral Surgery Procedure, by Report
+Limited Orthodontic Treatment of the Primary Dentition
+Limited Orthodontic Treatment of the Transitional Dentition
+Limited Orthodontic Treatment of the Adolescent Dentition
+Limited Orthodontic Treatment of the Adult Dentition
+Interceptive Orthodontic Treatment of the Primary Dentition
+Interceptive Orthodontic Treatment of the Transitional Dentition
+Comprehensive Orthodontic Treatment of the Transitional Dentition
+Comprehensive Orthodontic Treatment of the Adolescent Dentition
+Comprehensive Orthodontic Treatment of the Adult Dentition
+Removable Appliance Therapy
+Fixed Appliance Therapy
+Pre-Orthodontic Treatment Visit
+Periodic Orthodontic Treatment Visit (As Part of Contract)
+Orthodontic Retention (Removal of Appliances, Construction and Placemen t of Retainer(s))
+Orthodontic Treatment (Alternative Billing to a Contract Fee)
+Repair of Orthodontic Appliance
+Replacement of Lost or Broken Retainer
+Unspecified Orthodontic Procedure, by Report
+Palliative (Emergency) Treatment of Dental Pain - Minor Procedure
+Local Anesthesia, Not in Conjunction With Operative or Surgical Procedu res
+Regional Block Anesthesia
+Trigeminal Division Block Anesthesia
+Local Anesthesia
+Deep Sedation/General Anesthesia-First 30 Minutes
+Deep Sedation/General Anesthesia-Each Additional 15 Minutes
+Analgesia, Anxiolysis (Nitrous Oxide)
+Intravenous Conscious Sedation/Analgesia - First 30 Minutes
+Intravenous Conscious Sedation/Analgesia - Each Additional 15 Minutes
+Non-Intravenous Conscious Sedation
+Consultation (Other Than Treating Dentist)
+House/Extended Care Facility Call
+Hospital Call
+Office Visit, During Office Hours, Observation Only
+After Hours Office Visit
+Case Presentation (Not on Same Day as Evaluation)
+Therapeutic Drug Injection, by Report
+Other Drugs and/or Medicaments, by Report
+Application of Desensitizing Medicament
+Application of Desensitizing Resin for Cervical and/or Root Surface, Pe r Tooth
+Behavior Management, by Report
+Treatment of Complications (Post-Surgical)-Unusual Circumstances, by Re port
+Bite Guard, by Report
+Athletic Mouthguard
+Occlusal Analysis-Mounted Case
+Occlusal Adjustment-Limited
+Occlusal Adjustment-Complete
+Enamel Microabrasion (Removal of Discolored Surface Enamel Defects)
+Odontoplasty 1-2 Teeth
+External Bleaching - Per Arch
+External Bleaching - Per Tooth
+Internal Bleaching - Per Tooth
+InhouseWhitening
+Unspecified Adjunctive Procedure, by Report
+Post Op-misc
+Denture Adjust
+Bite Record
+Adjust Partial
+Cast P&C Seat
+Veneer Seat
+Alginates
+Inlay Seat
+Onlay Seat
+Fit Bands
+Soft reline
+NEXT APPOINTMENT
+Note
+PFM Seat
+All Cer Crn Seat
+Denture Deliver
+RPD Deliver
+Repair Deliver
+Whitening Deliver
+Bitegaurd Deliver
+Flipper Deliver
+Retainer Deliver
